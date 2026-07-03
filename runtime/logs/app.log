@@ -1,0 +1,2721 @@
+2026-06-12 20:43:22 [::1][-][u07ksck364buj8vvro42qfv7st][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: The directory is not writable by the Web process: /var/www/html/kayoedesign/assets in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php:251
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(564): yii\web\AssetManager->checkBasePathPermission()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(496): yii\web\AssetManager->publishDirectory()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(188): yii\web\AssetManager->publish()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(303): yii\web\AssetBundle->publish()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(274): yii\web\AssetManager->loadBundle()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/View.php(318): yii\web\AssetManager->getBundle()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(130): yii\web\View->registerAssetBundle()
+#7 /var/www/html/kayoedesign/vendor/yiisoft/yii2/validators/RequiredValidator.php(94): yii\web\AssetBundle::register()
+#8 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(835): yii\validators\RequiredValidator->clientValidateAttribute()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(235): yii\widgets\ActiveField->getClientOptions()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(225): yii\widgets\ActiveField->begin()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2-bootstrap5/src/ActiveField.php(266): yii\widgets\ActiveField->render()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(176): yii\bootstrap5\ActiveField->render()
+#13 /var/www/html/kayoedesign/views/site/login.php(30): yii\widgets\ActiveField->__toString()
+#14 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#15 [internal function]: yii\base\View->yii\base\{closure}()
+#16 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#17 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#18 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#19 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#20 /var/www/html/kayoedesign/controllers/SiteController.php(164): yii\base\Controller->render()
+#21 [internal function]: app\controllers\SiteController->actionLogin()
+#22 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#23 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#24 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#25 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#26 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#27 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#28 {main}
+2026-06-12 20:43:22 [::1][-][u07ksck364buj8vvro42qfv7st][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'u07ksck364buj8vvro42qfv7st'
+    '_csrf' => '13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"zcZZJVpkvU2Epg6l9suw-OQY080Qujr0\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_SEC_PURPOSE' => 'prefetch;prerender'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=u07ksck364buj8vvro42qfv7st; _csrf=13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22zcZZJVpkvU2Epg6l9suw-OQY080Qujr0%22%3B%7D'
+    'HTTP_IF_NONE_MATCH' => '\"166-6540a38999a74\"'
+    'HTTP_IF_MODIFIED_SINCE' => 'Fri, 12 Jun 2026 08:25:36 GMT'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '39330'
+    'REDIRECT_URL' => '/kayoedesign/jahe'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/jahe'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781271802.6128
+    'REQUEST_TIME' => 1781271802
+]
+2026-06-12 20:43:23 [::1][-][u07ksck364buj8vvro42qfv7st][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: The directory is not writable by the Web process: /var/www/html/kayoedesign/assets in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php:251
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(564): yii\web\AssetManager->checkBasePathPermission()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(496): yii\web\AssetManager->publishDirectory()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(188): yii\web\AssetManager->publish()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(303): yii\web\AssetBundle->publish()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(274): yii\web\AssetManager->loadBundle()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/View.php(318): yii\web\AssetManager->getBundle()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(130): yii\web\View->registerAssetBundle()
+#7 /var/www/html/kayoedesign/vendor/yiisoft/yii2/validators/RequiredValidator.php(94): yii\web\AssetBundle::register()
+#8 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(835): yii\validators\RequiredValidator->clientValidateAttribute()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(235): yii\widgets\ActiveField->getClientOptions()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(225): yii\widgets\ActiveField->begin()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2-bootstrap5/src/ActiveField.php(266): yii\widgets\ActiveField->render()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(176): yii\bootstrap5\ActiveField->render()
+#13 /var/www/html/kayoedesign/views/site/login.php(30): yii\widgets\ActiveField->__toString()
+#14 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#15 [internal function]: yii\base\View->yii\base\{closure}()
+#16 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#17 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#18 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#19 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#20 /var/www/html/kayoedesign/controllers/SiteController.php(164): yii\base\Controller->render()
+#21 [internal function]: app\controllers\SiteController->actionLogin()
+#22 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#23 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#24 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#25 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#26 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#27 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#28 {main}
+2026-06-12 20:43:23 [::1][-][u07ksck364buj8vvro42qfv7st][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'u07ksck364buj8vvro42qfv7st'
+    '_csrf' => '13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"zcZZJVpkvU2Epg6l9suw-OQY080Qujr0\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=u07ksck364buj8vvro42qfv7st; _csrf=13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22zcZZJVpkvU2Epg6l9suw-OQY080Qujr0%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '41714'
+    'REDIRECT_URL' => '/kayoedesign/jahe'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/jahe'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781271803.1573
+    'REQUEST_TIME' => 1781271803
+]
+2026-06-12 20:43:41 [::1][-][u07ksck364buj8vvro42qfv7st][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: The directory is not writable by the Web process: /var/www/html/kayoedesign/assets in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php:251
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(564): yii\web\AssetManager->checkBasePathPermission()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(496): yii\web\AssetManager->publishDirectory()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(188): yii\web\AssetManager->publish()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(303): yii\web\AssetBundle->publish()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(274): yii\web\AssetManager->loadBundle()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/View.php(318): yii\web\AssetManager->getBundle()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(130): yii\web\View->registerAssetBundle()
+#7 /var/www/html/kayoedesign/vendor/yiisoft/yii2/validators/RequiredValidator.php(94): yii\web\AssetBundle::register()
+#8 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(835): yii\validators\RequiredValidator->clientValidateAttribute()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(235): yii\widgets\ActiveField->getClientOptions()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(225): yii\widgets\ActiveField->begin()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2-bootstrap5/src/ActiveField.php(266): yii\widgets\ActiveField->render()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(176): yii\bootstrap5\ActiveField->render()
+#13 /var/www/html/kayoedesign/views/site/login.php(30): yii\widgets\ActiveField->__toString()
+#14 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#15 [internal function]: yii\base\View->yii\base\{closure}()
+#16 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#17 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#18 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#19 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#20 /var/www/html/kayoedesign/controllers/SiteController.php(164): yii\base\Controller->render()
+#21 [internal function]: app\controllers\SiteController->actionLogin()
+#22 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#23 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#24 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#25 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#26 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#27 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#28 {main}
+2026-06-12 20:43:41 [::1][-][u07ksck364buj8vvro42qfv7st][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'u07ksck364buj8vvro42qfv7st'
+    '_csrf' => '13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"zcZZJVpkvU2Epg6l9suw-OQY080Qujr0\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=u07ksck364buj8vvro42qfv7st; _csrf=13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22zcZZJVpkvU2Epg6l9suw-OQY080Qujr0%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '34148'
+    'REDIRECT_URL' => '/kayoedesign/jahe'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/jahe'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781271821.3675
+    'REQUEST_TIME' => 1781271821
+]
+2026-06-12 20:43:49 [::1][-][u07ksck364buj8vvro42qfv7st][error][yii\base\InvalidConfigException] yii\base\InvalidConfigException: The directory is not writable by the Web process: /var/www/html/kayoedesign/assets in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php:251
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(564): yii\web\AssetManager->checkBasePathPermission()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(496): yii\web\AssetManager->publishDirectory()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(188): yii\web\AssetManager->publish()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(303): yii\web\AssetBundle->publish()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetManager.php(274): yii\web\AssetManager->loadBundle()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/View.php(318): yii\web\AssetManager->getBundle()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/AssetBundle.php(130): yii\web\View->registerAssetBundle()
+#7 /var/www/html/kayoedesign/vendor/yiisoft/yii2/validators/RequiredValidator.php(94): yii\web\AssetBundle::register()
+#8 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(835): yii\validators\RequiredValidator->clientValidateAttribute()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(235): yii\widgets\ActiveField->getClientOptions()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(225): yii\widgets\ActiveField->begin()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2-bootstrap5/src/ActiveField.php(266): yii\widgets\ActiveField->render()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/widgets/ActiveField.php(176): yii\bootstrap5\ActiveField->render()
+#13 /var/www/html/kayoedesign/views/site/login.php(30): yii\widgets\ActiveField->__toString()
+#14 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#15 [internal function]: yii\base\View->yii\base\{closure}()
+#16 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#17 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#18 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#19 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#20 /var/www/html/kayoedesign/controllers/SiteController.php(164): yii\base\Controller->render()
+#21 [internal function]: app\controllers\SiteController->actionLogin()
+#22 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#23 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#24 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#25 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#26 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#27 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#28 {main}
+2026-06-12 20:43:49 [::1][-][u07ksck364buj8vvro42qfv7st][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'u07ksck364buj8vvro42qfv7st'
+    '_csrf' => '13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"zcZZJVpkvU2Epg6l9suw-OQY080Qujr0\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=u07ksck364buj8vvro42qfv7st; _csrf=13622e21d90c0e58572410f59b76eb2fc329bdceab07bfb221b50fa09cbe8b8da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22zcZZJVpkvU2Epg6l9suw-OQY080Qujr0%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '38482'
+    'REDIRECT_URL' => '/kayoedesign/jahe'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/jahe'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781271829.3723
+    'REQUEST_TIME' => 1781271829
+]
+2026-06-12 20:46:00 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][error][ParseError] ParseError: syntax error, unexpected token "if" in /var/www/html/kayoedesign/controllers/KencurController.php:222
+Stack trace:
+#0 [internal function]: yii\BaseYii::autoload()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(662): class_exists()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(618): yii\base\Module->createControllerByID()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(542): yii\base\Module->createController()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#6 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#7 {main}
+2026-06-12 20:46:00 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'mqq0r8i92dmmvjdj0ptsv07qht'
+    '_csrf' => '4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"UZm09fyHptEi4ygJppDMSjr5HJiGHV09\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781275560
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=mqq0r8i92dmmvjdj0ptsv07qht; _csrf=4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22UZm09fyHptEi4ygJppDMSjr5HJiGHV09%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '44250'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781271960.6387
+    'REQUEST_TIME' => 1781271960
+]
+2026-06-12 20:53:42 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Unknown scenario: update in /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Model.php:374
+Stack trace:
+#0 /var/www/html/kayoedesign/controllers/KencurController.php(245): yii\base\Model->validate()
+#1 [internal function]: app\controllers\KencurController->actionUser()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#7 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#8 {main}
+2026-06-12 20:53:42 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][info][application] $_GET = [
+    'edit' => '3'
+]
+
+$_POST = [
+    '_csrf' => 'Y-sizzNSFHs6O9_vb4nDS7iFcRCWpKYe9NPj2kMOcvY2sU__CjRtM0pPmoZb8KQByPU1XcXO1Cu8mYqdC1hCzw=='
+    'UserForm' => [
+        'role' => 'Admin'
+        'status' => '1'
+        'email' => 'isa.anshori.skom@gmail.com'
+        'gmail' => 'isa.anshori.skom@gmail.com'
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'mqq0r8i92dmmvjdj0ptsv07qht'
+    '_csrf' => '4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"UZm09fyHptEi4ygJppDMSjr5HJiGHV09\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781276022
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '268'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user?edit=3'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=mqq0r8i92dmmvjdj0ptsv07qht; _csrf=4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22UZm09fyHptEi4ygJppDMSjr5HJiGHV09%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '47108'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'REDIRECT_QUERY_STRING' => 'edit=3'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'edit=3'
+    'REQUEST_URI' => '/kayoedesign/user?edit=3'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781272422.4726
+    'REQUEST_TIME' => 1781272422
+]
+2026-06-12 20:54:53 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Unknown scenario:  in /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Model.php:374
+Stack trace:
+#0 /var/www/html/kayoedesign/controllers/KencurController.php(245): yii\base\Model->validate()
+#1 [internal function]: app\controllers\KencurController->actionUser()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#7 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#8 {main}
+2026-06-12 20:54:53 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][info][application] $_GET = [
+    'edit' => '3'
+]
+
+$_POST = [
+    '_csrf' => '9sQ5_8yvjCeGlo-Sj7hbVNjWYYSgMoXvd637hvKyA3OjnlTP9cn1b_biyvu7wTweqKYlyfNY99o_55LBuuQzSg=='
+    'UserForm' => [
+        'role' => 'Admin'
+        'status' => '1'
+        'email' => 'isa.anshori.skom@gmail.com'
+        'gmail' => 'isa.anshori.skom@gmail.com'
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'mqq0r8i92dmmvjdj0ptsv07qht'
+    '_csrf' => '4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"UZm09fyHptEi4ygJppDMSjr5HJiGHV09\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781276093
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '268'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user?edit=3'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=mqq0r8i92dmmvjdj0ptsv07qht; _csrf=4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22UZm09fyHptEi4ygJppDMSjr5HJiGHV09%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '41790'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'REDIRECT_QUERY_STRING' => 'edit=3'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'edit=3'
+    'REQUEST_URI' => '/kayoedesign/user?edit=3'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781272493.2028
+    'REQUEST_TIME' => 1781272493
+]
+2026-06-12 20:57:29 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][error][Error] Error: Attempt to assign property "scenario" on null in /var/www/html/kayoedesign/models/UserForm.php:43
+Stack trace:
+#0 /var/www/html/kayoedesign/controllers/KencurController.php(274): app\models\UserForm->insert()
+#1 [internal function]: app\controllers\KencurController->actionUser()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#7 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#8 {main}
+2026-06-12 20:57:29 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][info][application] $_GET = []
+
+$_POST = [
+    '_csrf' => 'P_82Mfj5v27TqQhh4Ay8MowfWUca3RoFDQIkc0CDRJBqpVsBwZ_GJqPdTQjUddt4_G8dCkm3aDBFSE00CNV0qQ=='
+    'UserForm' => [
+        'role' => ''
+        'status' => ''
+        'email' => ''
+        'gmail' => ''
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'mqq0r8i92dmmvjdj0ptsv07qht'
+    '_csrf' => '4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"UZm09fyHptEi4ygJppDMSjr5HJiGHV09\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781276249
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '206'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=mqq0r8i92dmmvjdj0ptsv07qht; _csrf=4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22UZm09fyHptEi4ygJppDMSjr5HJiGHV09%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '60540'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781272649.1109
+    'REQUEST_TIME' => 1781272649
+]
+2026-06-12 21:01:22 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][error][yii\base\InvalidArgumentException] yii\base\InvalidArgumentException: Unknown scenario: create in /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Model.php:374
+Stack trace:
+#0 /var/www/html/kayoedesign/controllers/KencurController.php(246): yii\base\Model->validate()
+#1 [internal function]: app\controllers\KencurController->actionUser()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#7 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#8 {main}
+2026-06-12 21:01:22 [::1][1][mqq0r8i92dmmvjdj0ptsv07qht][info][application] $_GET = []
+
+$_POST = [
+    '_csrf' => 'mTaj_JSo_MHLBU01YcVxEA3hh3qOPLJuKWlf6Jx8TxjMbM7Mrc6FibtxCFxVvBZafZHDN91WwFthIzav1Cp_IQ=='
+    'UserForm' => [
+        'role' => ''
+        'status' => ''
+        'email' => ''
+        'gmail' => ''
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'mqq0r8i92dmmvjdj0ptsv07qht'
+    '_csrf' => '4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"UZm09fyHptEi4ygJppDMSjr5HJiGHV09\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781276482
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '206'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=mqq0r8i92dmmvjdj0ptsv07qht; _csrf=4236746c917cf2a24eb78a4f4481e7effb31fbdeee7d6a6bc919546ade5128d6a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22UZm09fyHptEi4ygJppDMSjr5HJiGHV09%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '39480'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781272882.8531
+    'REQUEST_TIME' => 1781272882
+]
+2026-06-12 21:30:43 [::1][1][4881fubpt6hdv21mcin1b26rds][error][yii\base\ErrorException:2] yii\base\ErrorException: Undefined variable $string in /var/www/html/kayoedesign/models/UserForm.php:77
+Stack trace:
+#0 /var/www/html/kayoedesign/models/UserForm.php(77): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/controllers/KencurController.php(264): app\models\UserForm->update()
+#2 [internal function]: app\controllers\KencurController->actionUser()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#7 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#8 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#9 {main}
+2026-06-12 21:30:43 [::1][1][4881fubpt6hdv21mcin1b26rds][info][application] $_GET = [
+    'edit' => '1'
+]
+
+$_POST = [
+    '_csrf' => 'bHbyO1SL_tRKrJUEDwTaSw_kylaULPa_nTwUvmoVF605QMJMENKw4A_1_XVqTu0xOLScZaxvoNerXXDMLWNQ3A=='
+    'UserForm' => [
+        'role' => 'Super Admin'
+        'status' => '1'
+        'email' => 'kurniawan.sahrul@kayoedesign.co.id'
+        'gmail' => 'isa.anshori.skom@gmail.com'
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '4881fubpt6hdv21mcin1b26rds'
+    '_csrf' => '30100b205b067113500f8346fd56abc192233ac77ce2d46f670cbe283282f11da:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"U60wDYN4EYhqeJ7z7PV38CVh6adrGvGq\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781278243
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '282'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Chromium\";v=\"148\", \"Google Chrome\";v=\"148\", \"Not/A)Brand\";v=\"99\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user?edit=1'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=4881fubpt6hdv21mcin1b26rds; _csrf=30100b205b067113500f8346fd56abc192233ac77ce2d46f670cbe283282f11da%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22U60wDYN4EYhqeJ7z7PV38CVh6adrGvGq%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '48964'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'REDIRECT_QUERY_STRING' => 'edit=1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'edit=1'
+    'REQUEST_URI' => '/kayoedesign/user?edit=1'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781274642.9586
+    'REQUEST_TIME' => 1781274642
+]
+2026-06-13 21:50:05 [::1][1][tab9t13apcceuqh5l9nl7v18aa][error][yii\db\IntegrityException] PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail' in /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php:1320
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1320): PDOStatement->execute()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1120): yii\db\Command->internalExecute()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Schema.php(432): yii\db\Command->execute()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(627): yii\db\Schema->insert()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(565): yii\db\ActiveRecord->insertInternal()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(695): yii\db\ActiveRecord->insert()
+#6 /var/www/html/kayoedesign/models/UserForm.php(57): yii\db\BaseActiveRecord->save()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(284): app\models\UserForm->insert()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+
+Next yii\db\IntegrityException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail'
+The SQL being executed was: INSERT INTO `muvti_users` (`role`, `username`, `email`, `gmail`, `password`, `authKey`, `accessToken`, `status`) VALUES ('Admin', 'isa.anshori.skom@gmail.com', 'isa.anshori.skom@gmail.com', 'isa.anshori.skom@gmail.com', '$2y$13$xhbi6BdoGT1PT5TNz5xmFuBh21yOLXj2iYJnDXW7fNID.0l/.tIn2', '-', '-', TRUE) in /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Schema.php:677
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1325): yii\db\Schema->convertException()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1120): yii\db\Command->internalExecute()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Schema.php(432): yii\db\Command->execute()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(627): yii\db\Schema->insert()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(565): yii\db\ActiveRecord->insertInternal()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(695): yii\db\ActiveRecord->insert()
+#6 /var/www/html/kayoedesign/models/UserForm.php(57): yii\db\BaseActiveRecord->save()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(284): app\models\UserForm->insert()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+Additional Information:
+Array
+(
+    [0] => 23000
+    [1] => 1062
+    [2] => Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail'
+)
+
+2026-06-13 21:50:05 [::1][1][tab9t13apcceuqh5l9nl7v18aa][info][application] $_GET = []
+
+$_POST = [
+    '_csrf' => 'UJqfVElDDnbY1Ret45nXU0HuqIKI0inoW9-3H0u90NUWwM5kZDd_H-uzJsm52q4RJrrE1-uQGIcLqO1PM-m9hA=='
+    'UserForm' => [
+        'role' => 'Admin'
+        'status' => '1'
+        'email' => 'isa.anshori.skom@gmail.com'
+        'gmail' => 'isa.anshori.skom@gmail.com'
+        'password' => 'jjjlljl'
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'tab9t13apcceuqh5l9nl7v18aa'
+    '_csrf' => '592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781365805
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '275'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=tab9t13apcceuqh5l9nl7v18aa; _csrf=592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '53666'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781362205.4949
+    'REQUEST_TIME' => 1781362205
+]
+2026-06-13 21:54:30 [::1][1][tab9t13apcceuqh5l9nl7v18aa][error][yii\db\IntegrityException] PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail' in /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php:1320
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1320): PDOStatement->execute()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1120): yii\db\Command->internalExecute()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(331): yii\db\Command->execute()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(827): yii\db\ActiveRecord::updateAll()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(703): yii\db\BaseActiveRecord->updateInternal()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(698): yii\db\ActiveRecord->update()
+#6 /var/www/html/kayoedesign/models/UserForm.php(82): yii\db\BaseActiveRecord->save()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(264): app\models\UserForm->update()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+
+Next yii\db\IntegrityException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail'
+The SQL being executed was: UPDATE `muvti_users` SET `gmail`='isa.anshori.skom@gmail.com', `status`=TRUE WHERE `id`=1 in /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Schema.php:677
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1325): yii\db\Schema->convertException()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1120): yii\db\Command->internalExecute()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(331): yii\db\Command->execute()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(827): yii\db\ActiveRecord::updateAll()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(703): yii\db\BaseActiveRecord->updateInternal()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(698): yii\db\ActiveRecord->update()
+#6 /var/www/html/kayoedesign/models/UserForm.php(82): yii\db\BaseActiveRecord->save()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(264): app\models\UserForm->update()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+Additional Information:
+Array
+(
+    [0] => 23000
+    [1] => 1062
+    [2] => Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail'
+)
+
+2026-06-13 21:54:30 [::1][1][tab9t13apcceuqh5l9nl7v18aa][info][application] $_GET = [
+    'edit' => '1'
+]
+
+$_POST = [
+    '_csrf' => 'hAJpbtfh0DMBJbCkht4gU2e_dgYTK85pGe21oSYiBgHCWDhe-pWhWjJDgcDcnVkRAOsaU3Bp_wZJmu_xXnZrUA=='
+    'UserForm' => [
+        'role' => 'Super Admin'
+        'status' => '1'
+        'email' => 'kurniawan.sahrul@kayoedesign.co.id'
+        'gmail' => 'isa.anshori.skom@gmail.com'
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'tab9t13apcceuqh5l9nl7v18aa'
+    '_csrf' => '592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781366070
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '282'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user?edit=1'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=tab9t13apcceuqh5l9nl7v18aa; _csrf=592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '51486'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'REDIRECT_QUERY_STRING' => 'edit=1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'edit=1'
+    'REQUEST_URI' => '/kayoedesign/user?edit=1'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781362470.0566
+    'REQUEST_TIME' => 1781362470
+]
+2026-06-13 22:02:31 [::1][1][tab9t13apcceuqh5l9nl7v18aa][error][yii\db\IntegrityException] PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail' in /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php:1320
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1320): PDOStatement->execute()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1120): yii\db\Command->internalExecute()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(331): yii\db\Command->execute()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(827): yii\db\ActiveRecord::updateAll()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(703): yii\db\BaseActiveRecord->updateInternal()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(698): yii\db\ActiveRecord->update()
+#6 /var/www/html/kayoedesign/models/UserForm.php(82): yii\db\BaseActiveRecord->save()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(264): app\models\UserForm->update()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+
+Next yii\db\IntegrityException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail'
+The SQL being executed was: UPDATE `muvti_users` SET `gmail`='isa.anshori.skom@gmail.com', `status`=TRUE WHERE `id`=1 in /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Schema.php:677
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1325): yii\db\Schema->convertException()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/Command.php(1120): yii\db\Command->internalExecute()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(331): yii\db\Command->execute()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(827): yii\db\ActiveRecord::updateAll()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/ActiveRecord.php(703): yii\db\BaseActiveRecord->updateInternal()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/db/BaseActiveRecord.php(698): yii\db\ActiveRecord->update()
+#6 /var/www/html/kayoedesign/models/UserForm.php(82): yii\db\BaseActiveRecord->save()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(264): app\models\UserForm->update()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+Additional Information:
+Array
+(
+    [0] => 23000
+    [1] => 1062
+    [2] => Duplicate entry 'isa.anshori.skom@gmail.com' for key 'muvti_users.gmail'
+)
+
+2026-06-13 22:02:31 [::1][1][tab9t13apcceuqh5l9nl7v18aa][info][application] $_GET = [
+    'edit' => '1'
+]
+
+$_POST = [
+    '_csrf' => 'AA9DefVFkndUTh6yLg22EWksOCGV4n4csI6dBXviucZGVRJJ2DHjHmcoL9Z0Ts9TDnhUdPagT3Pg-cdVA7bUlw=='
+    'UserForm' => [
+        'role' => 'Super Admin'
+        'status' => '1'
+        'email' => 'kurniawan.sahrul@kayoedesign.co.id'
+        'gmail' => 'isa.anshori.skom@gmail.com'
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'tab9t13apcceuqh5l9nl7v18aa'
+    '_csrf' => '592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781366551
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '282'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user?edit=1'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=tab9t13apcceuqh5l9nl7v18aa; _csrf=592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '57390'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'REDIRECT_QUERY_STRING' => 'edit=1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'edit=1'
+    'REQUEST_URI' => '/kayoedesign/user?edit=1'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781362951.1793
+    'REQUEST_TIME' => 1781362951
+]
+2026-06-13 22:08:45 [::1][1][tab9t13apcceuqh5l9nl7v18aa][error][Error] Error: Call to undefined method app\models\UserForm::getDb() in /var/www/html/kayoedesign/vendor/yiisoft/yii2/validators/UniqueValidator.php:147
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/validators/Validator.php(260): yii\validators\UniqueValidator->validateAttribute()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Model.php(384): yii\validators\Validator->validateAttributes()
+#2 /var/www/html/kayoedesign/controllers/KencurController.php(245): yii\base\Model->validate()
+#3 [internal function]: app\controllers\KencurController->actionUser()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#7 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#8 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#9 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#10 {main}
+2026-06-13 22:08:45 [::1][1][tab9t13apcceuqh5l9nl7v18aa][info][application] $_GET = [
+    'edit' => '1'
+]
+
+$_POST = [
+    '_csrf' => 'yudZhR1gLGbaaIZethRk-uQ8I86HLKdNzLiwJCx4LsCMvQi1MBRdD-kOtzrsVx24g2hPm-RuliKcz-p0VCxDkQ=='
+    'UserForm' => [
+        'role' => 'Super Admin'
+        'status' => '1'
+        'email' => 'kurniawan.sahrul@kayoedesign.co.id'
+        'gmail' => 'isa.anshori.skom@gmail.com'
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'tab9t13apcceuqh5l9nl7v18aa'
+    '_csrf' => '592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781366925
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '282'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user?edit=1'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=tab9t13apcceuqh5l9nl7v18aa; _csrf=592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '56102'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'REDIRECT_QUERY_STRING' => 'edit=1'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'edit=1'
+    'REQUEST_URI' => '/kayoedesign/user?edit=1'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781363324.9979
+    'REQUEST_TIME' => 1781363324
+]
+2026-06-13 22:14:00 [::1][1][tab9t13apcceuqh5l9nl7v18aa][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Page not found. in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Request.php:329
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(84): yii\web\Request->resolve()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#2 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#3 {main}
+2026-06-13 22:14:00 [::1][1][tab9t13apcceuqh5l9nl7v18aa][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'tab9t13apcceuqh5l9nl7v18aa'
+    '_csrf' => '592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781367240
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=tab9t13apcceuqh5l9nl7v18aa; _csrf=592ce88419155db3304dc97845666d629fc45e126b69a211f5a489d0d4fda2d7a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22FZQ0-tqi3f1dZCyBgTlUcB1oPwZPxTmQ%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '58306'
+    'REDIRECT_URL' => '/kayoedesign/r=gii'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/r=gii'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781363640.7351
+    'REQUEST_TIME' => 1781363640
+]
+2026-06-13 22:46:09 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Trying to access array offset on value of type int in /var/www/html/kayoedesign/views/kencur/user.php:134
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(134): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(311): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 22:46:09 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781369169
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '42350'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781365569.1532
+    'REQUEST_TIME' => 1781365569
+]
+2026-06-13 22:50:15 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][ArgumentCountError] ArgumentCountError: var_dump() expects at least 1 argument, 0 given in /var/www/html/kayoedesign/controllers/KencurController.php:224
+Stack trace:
+#0 /var/www/html/kayoedesign/controllers/KencurController.php(224): var_dump()
+#1 [internal function]: app\controllers\KencurController->actionUser()
+#2 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#7 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#8 {main}
+2026-06-13 22:50:15 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781369415
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '44992'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781365815.152
+    'REQUEST_TIME' => 1781365815
+]
+2026-06-13 22:50:36 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Trying to access array offset on value of type int in /var/www/html/kayoedesign/views/kencur/user.php:134
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(134): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 22:50:36 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781369436
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '43534'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781365836.1128
+    'REQUEST_TIME' => 1781365836
+]
+2026-06-13 22:51:17 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Trying to access array offset on value of type int in /var/www/html/kayoedesign/views/kencur/user.php:134
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(134): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 22:51:17 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781369477
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '54230'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781365877.2765
+    'REQUEST_TIME' => 1781365877
+]
+2026-06-13 22:53:58 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Trying to access array offset on value of type int in /var/www/html/kayoedesign/views/kencur/user.php:134
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(134): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 22:53:58 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781369638
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '38842'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781366038.0677
+    'REQUEST_TIME' => 1781366038
+]
+2026-06-13 22:58:31 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Trying to access array offset on value of type int in /var/www/html/kayoedesign/views/kencur/user.php:134
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(134): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 22:58:31 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781369911
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '56724'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781366311.6522
+    'REQUEST_TIME' => 1781366311
+]
+2026-06-13 22:59:44 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Trying to access array offset on value of type int in /var/www/html/kayoedesign/views/kencur/user.php:134
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(134): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 22:59:44 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781369984
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '54754'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781366384.2957
+    'REQUEST_TIME' => 1781366384
+]
+2026-06-13 23:00:23 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Undefined variable $value in /var/www/html/kayoedesign/views/kencur/user.php:136
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(136): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 23:00:23 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781370023
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '54764'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781366423.8367
+    'REQUEST_TIME' => 1781366423
+]
+2026-06-13 23:00:37 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Undefined variable $value in /var/www/html/kayoedesign/views/kencur/user.php:136
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(136): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 23:00:37 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781370037
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '41960'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781366437.0852
+    'REQUEST_TIME' => 1781366437
+]
+2026-06-13 23:01:34 [::1][2][5dan4evgji0rs8g255rb0crq6p][error][yii\base\ErrorException:2] yii\base\ErrorException: Attempt to read property "email" on int in /var/www/html/kayoedesign/views/kencur/user.php:131
+Stack trace:
+#0 /var/www/html/kayoedesign/views/kencur/user.php(131): yii\base\ErrorHandler->handleError()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(345): require('...')
+#2 [internal function]: yii\base\View->yii\base\{closure}()
+#3 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(350): call_user_func_array()
+#4 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(257): yii\base\View->renderPhpFile()
+#5 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/View.php(156): yii\base\View->renderFile()
+#6 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(423): yii\base\View->render()
+#7 /var/www/html/kayoedesign/controllers/KencurController.php(320): yii\base\Controller->render()
+#8 [internal function]: app\controllers\KencurController->actionUser()
+#9 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/InlineAction.php(60): call_user_func_array()
+#10 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Controller.php(182): yii\base\InlineAction->runWithParams()
+#11 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Module.php(547): yii\base\Controller->runAction()
+#12 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(105): yii\base\Module->runAction()
+#13 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#14 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#15 {main}
+2026-06-13 23:01:34 [::1][2][5dan4evgji0rs8g255rb0crq6p][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '5dan4evgji0rs8g255rb0crq6p'
+    '_csrf' => '780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"3Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 2
+    '__authKey' => '-'
+    '__expire' => 1781370094
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'none'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=5dan4evgji0rs8g255rb0crq6p; _csrf=780cd51ef43c357fadec351b5abdbb45768e0ac29ad2ff777c33b8eb855d2957a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%223Pu2I1cFsM_gyaDFgJ5JGxg1fiAPgLpU%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '58122'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/user'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781366494.245
+    'REQUEST_TIME' => 1781366494
+]
+2026-06-13 23:09:03 [::1][1][-][error][yii\symfonymailer\Mailer::sendMessage] Failed to authenticate on SMTP server with username "zaf.amartha.makmur@kayoedesign.co.id" using the following authenticators: "LOGIN", "PLAIN". Authenticator "LOGIN" returned "Expected response code "235" but got code "535", with message "535 Incorrect authentication data".". Authenticator "PLAIN" returned "Expected response code "235" but got code "535", with message "535 Incorrect authentication data".".
+    in /var/www/html/kayoedesign/controllers/KencurController.php:715
+    in /var/www/html/kayoedesign/controllers/KencurController.php:283
+2026-06-13 23:08:54 [::1][1][-][info][application] $_GET = [
+    'edit' => '2'
+]
+
+$_POST = [
+    '_csrf' => 'pEoBO5AzvzNUQOcJpDstc-dAxCSI2xfDfxYWZ5dABcPlJ1RPxXfMWjltvj31XR4huA2pQOCLWpcbYkUJ5ANyiw=='
+    'UserForm' => [
+        'role' => 'Admin'
+        'status' => '1'
+        'email' => 'zaf.amartha.makmur@kayoedesign.co.id'
+        'gmail' => 'c.anshori.skom@gmail.com'
+        'password' => ''
+    ]
+]
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => '9v62p5aqo2cbegj65d8h144pe6'
+    '_csrf' => '4cafccd44075a2a0f858b76f34f9fee3dcb902de9c4b50ade6527cf6dd69d5e8a:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"AmUtUDsim-Y4Qf3R_MmdhPMTdtSnsCwH\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781370534
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'CONTENT_LENGTH' => '276'
+    'HTTP_CACHE_CONTROL' => 'max-age=0'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_DNT' => '1'
+    'HTTP_UPGRADE_INSECURE_REQUESTS' => '1'
+    'CONTENT_TYPE' => 'application/x-www-form-urlencoded'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_ORIGIN' => 'http://localhost'
+    'HTTP_ACCEPT' => 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'navigate'
+    'HTTP_SEC_FETCH_USER' => '?1'
+    'HTTP_SEC_FETCH_DEST' => 'document'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/user?edit=2'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=9v62p5aqo2cbegj65d8h144pe6; _csrf=4cafccd44075a2a0f858b76f34f9fee3dcb902de9c4b50ade6527cf6dd69d5e8a%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%22AmUtUDsim-Y4Qf3R_MmdhPMTdtSnsCwH%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '49394'
+    'REDIRECT_URL' => '/kayoedesign/user'
+    'REDIRECT_QUERY_STRING' => 'edit=2'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'POST'
+    'QUERY_STRING' => 'edit=2'
+    'REQUEST_URI' => '/kayoedesign/user?edit=2'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781366934.9443
+    'REQUEST_TIME' => 1781366934
+]
+2026-06-14 21:19:25 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Page not found. in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Request.php:329
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(84): yii\web\Request->resolve()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#2 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#3 {main}
+2026-06-14 21:19:25 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'pmf63946s79mb0ve7s4mfa3e1g'
+    '_csrf' => '0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"5q9Qv84RcABZlcPQtRc1RPUm3AhcWuud\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781450365
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_DNT' => '1'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_ACCEPT' => 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'no-cors'
+    'HTTP_SEC_FETCH_DEST' => 'image'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/projects'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=pmf63946s79mb0ve7s4mfa3e1g; _csrf=0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%225q9Qv84RcABZlcPQtRc1RPUm3AhcWuud%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '38074'
+    'REDIRECT_URL' => '/kayoedesign/assets/img/projects/13-.png'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/assets/img/projects/13-.png'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781446765.7326
+    'REQUEST_TIME' => 1781446765
+]
+2026-06-14 21:19:25 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Page not found. in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Request.php:329
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(84): yii\web\Request->resolve()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#2 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#3 {main}
+2026-06-14 21:19:25 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'pmf63946s79mb0ve7s4mfa3e1g'
+    '_csrf' => '0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"5q9Qv84RcABZlcPQtRc1RPUm3AhcWuud\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781450365
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_DNT' => '1'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_ACCEPT' => 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'no-cors'
+    'HTTP_SEC_FETCH_DEST' => 'image'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/projects'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=pmf63946s79mb0ve7s4mfa3e1g; _csrf=0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%225q9Qv84RcABZlcPQtRc1RPUm3AhcWuud%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '57248'
+    'REDIRECT_URL' => '/kayoedesign/assets/img/projects/13-.png'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/assets/img/projects/13-.png'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781446765.9295
+    'REQUEST_TIME' => 1781446765
+]
+2026-06-14 21:35:04 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Page not found. in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Request.php:329
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(84): yii\web\Request->resolve()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#2 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#3 {main}
+2026-06-14 21:35:04 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'pmf63946s79mb0ve7s4mfa3e1g'
+    '_csrf' => '0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"5q9Qv84RcABZlcPQtRc1RPUm3AhcWuud\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781451304
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_DNT' => '1'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_ACCEPT' => 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'no-cors'
+    'HTTP_SEC_FETCH_DEST' => 'image'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/projects'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=pmf63946s79mb0ve7s4mfa3e1g; _csrf=0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%225q9Qv84RcABZlcPQtRc1RPUm3AhcWuud%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '44268'
+    'REDIRECT_URL' => '/kayoedesign/assets/img/projects/13-.png'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/assets/img/projects/13-.png'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781447704.2642
+    'REQUEST_TIME' => 1781447704
+]
+2026-06-14 21:35:04 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Page not found. in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Request.php:329
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(84): yii\web\Request->resolve()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#2 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#3 {main}
+2026-06-14 21:35:04 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'pmf63946s79mb0ve7s4mfa3e1g'
+    '_csrf' => '0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"5q9Qv84RcABZlcPQtRc1RPUm3AhcWuud\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781451304
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_DNT' => '1'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_ACCEPT' => 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'no-cors'
+    'HTTP_SEC_FETCH_DEST' => 'image'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/projects'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=pmf63946s79mb0ve7s4mfa3e1g; _csrf=0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%225q9Qv84RcABZlcPQtRc1RPUm3AhcWuud%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '44270'
+    'REDIRECT_URL' => '/kayoedesign/assets/img/projects/13-.png'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/assets/img/projects/13-.png'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781447704.5249
+    'REQUEST_TIME' => 1781447704
+]
+2026-06-14 22:08:56 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Page not found. in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Request.php:329
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(84): yii\web\Request->resolve()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#2 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#3 {main}
+2026-06-14 22:08:56 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'pmf63946s79mb0ve7s4mfa3e1g'
+    '_csrf' => '0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"5q9Qv84RcABZlcPQtRc1RPUm3AhcWuud\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781453336
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_DNT' => '1'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_ACCEPT' => 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'no-cors'
+    'HTTP_SEC_FETCH_DEST' => 'image'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/project?item=3'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=pmf63946s79mb0ve7s4mfa3e1g; _csrf=0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%225q9Qv84RcABZlcPQtRc1RPUm3AhcWuud%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '41908'
+    'REDIRECT_URL' => '/kayoedesign/-'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/-'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781449736.0433
+    'REQUEST_TIME' => 1781449736
+]
+2026-06-14 22:10:29 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][error][yii\web\HttpException:404] yii\web\NotFoundHttpException: Page not found. in /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Request.php:329
+Stack trace:
+#0 /var/www/html/kayoedesign/vendor/yiisoft/yii2/web/Application.php(84): yii\web\Request->resolve()
+#1 /var/www/html/kayoedesign/vendor/yiisoft/yii2/base/Application.php(382): yii\web\Application->handleRequest()
+#2 /var/www/html/kayoedesign/index.php(12): yii\base\Application->run()
+#3 {main}
+2026-06-14 22:10:29 [::1][1][pmf63946s79mb0ve7s4mfa3e1g][info][application] $_GET = []
+
+$_POST = []
+
+$_FILES = []
+
+$_COOKIE = [
+    'appearance' => 'system'
+    'PHPSESSID' => 'pmf63946s79mb0ve7s4mfa3e1g'
+    '_csrf' => '0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba:2:{i:0;s:5:\"_csrf\";i:1;s:32:\"5q9Qv84RcABZlcPQtRc1RPUm3AhcWuud\";}'
+]
+
+$_SESSION = [
+    '__flash' => []
+    '__id' => 1
+    '__authKey' => '-'
+    '__expire' => 1781453429
+]
+
+$_SERVER = [
+    'REDIRECT_STATUS' => '200'
+    'HTTP_HOST' => 'localhost'
+    'HTTP_CONNECTION' => 'keep-alive'
+    'HTTP_SEC_CH_UA_PLATFORM' => '\"Windows\"'
+    'HTTP_USER_AGENT' => 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36'
+    'HTTP_SEC_CH_UA' => '\"Google Chrome\";v=\"149\", \"Chromium\";v=\"149\", \"Not)A;Brand\";v=\"24\"'
+    'HTTP_DNT' => '1'
+    'HTTP_SEC_CH_UA_MOBILE' => '?0'
+    'HTTP_ACCEPT' => 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8'
+    'HTTP_SEC_FETCH_SITE' => 'same-origin'
+    'HTTP_SEC_FETCH_MODE' => 'no-cors'
+    'HTTP_SEC_FETCH_DEST' => 'image'
+    'HTTP_REFERER' => 'http://localhost/kayoedesign/project?item=3'
+    'HTTP_ACCEPT_ENCODING' => 'gzip, deflate, br, zstd'
+    'HTTP_ACCEPT_LANGUAGE' => 'en-US,en;q=0.9,id-ID;q=0.8,id;q=0.7'
+    'HTTP_COOKIE' => 'appearance=system; PHPSESSID=pmf63946s79mb0ve7s4mfa3e1g; _csrf=0bc2cc976fd06bb75f5b70eaea5312ad9fc31241708d819ee78a51dea0c8de6ba%3A2%3A%7Bi%3A0%3Bs%3A5%3A%22_csrf%22%3Bi%3A1%3Bs%3A32%3A%225q9Qv84RcABZlcPQtRc1RPUm3AhcWuud%22%3B%7D'
+    'PATH' => '/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/snap/bin'
+    'SERVER_SIGNATURE' => '<address>Apache/2.4.58 (Ubuntu) Server at localhost Port 80</address>
+'
+    'SERVER_SOFTWARE' => 'Apache/2.4.58 (Ubuntu)'
+    'SERVER_NAME' => 'localhost'
+    'SERVER_ADDR' => '::1'
+    'SERVER_PORT' => '80'
+    'REMOTE_ADDR' => '::1'
+    'DOCUMENT_ROOT' => '/var/www/html'
+    'REQUEST_SCHEME' => 'http'
+    'CONTEXT_PREFIX' => ''
+    'CONTEXT_DOCUMENT_ROOT' => '/var/www/html'
+    'SERVER_ADMIN' => 'webmaster@localhost'
+    'SCRIPT_FILENAME' => '/var/www/html/kayoedesign/index.php'
+    'REMOTE_PORT' => '38940'
+    'REDIRECT_URL' => '/kayoedesign/-'
+    'GATEWAY_INTERFACE' => 'CGI/1.1'
+    'SERVER_PROTOCOL' => 'HTTP/1.1'
+    'REQUEST_METHOD' => 'GET'
+    'QUERY_STRING' => ''
+    'REQUEST_URI' => '/kayoedesign/-'
+    'SCRIPT_NAME' => '/kayoedesign/index.php'
+    'PHP_SELF' => '/kayoedesign/index.php'
+    'REQUEST_TIME_FLOAT' => 1781449829.4382
+    'REQUEST_TIME' => 1781449829
+]
